@@ -3,7 +3,7 @@ import {
   numericAsciiAlphabet,
   specialCharactersAsciiAlphabet,
   uppercaseAsciiAlphabet,
-} from "@moontalk/text"
+} from "@cutticat/text"
 
 /** Длина пароля по умолчанию (16 символов). */
 export const defaultPasswordLength = 16

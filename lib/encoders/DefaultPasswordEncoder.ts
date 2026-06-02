@@ -1,4 +1,4 @@
-import type { DeepReadonly, FullyUndefinable } from "@moontalk/types"
+import type { DeepReadonly, FullyUndefinable } from "@cutticat/types"
 import { BcryptPasswordEncoder } from "./BcryptPasswordEncoder.js"
 import { DelegatingPasswordEncoder } from "./DelegatingPasswordEncoder.js"
 import { PlainTextPasswordEncoder } from "./PlainTextPasswordEncoder.js"

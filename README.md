@@ -1,6 +1,6 @@
-# @moontalk/passwords
+# @cutticat/passwords
 
-Библиотека кодирования и генерации паролей в проекте MoonTalk.
+Библиотека кодирования и генерации паролей в проекте CuttiCat.
 
 ## Содержание
 
@@ -13,12 +13,12 @@
 
 ## Обзор
 
-Библиотека предоставляет кодировщики паролей (PlainText, Bcrypt, DelegatingPasswordEncoder, DefaultPasswordEncoder) и функцию генерации случайных паролей. Использует типы из `@moontalk/types` и алфавиты из `@moontalk/text`.
+Библиотека предоставляет кодировщики паролей (PlainText, Bcrypt, DelegatingPasswordEncoder, DefaultPasswordEncoder) и функцию генерации случайных паролей. Использует типы из `@cutticat/types` и алфавиты из `@cutticat/text`.
 
 ## Установка
 
 ```bash
-pnpm i @moontalk/passwords
+pnpm i @cutticat/passwords
 ```
 
 ## Быстрый старт
@@ -29,7 +29,7 @@ import {
   DefaultPasswordEncoder,
   generateRandomPassword,
   PlainTextPasswordEncoder,
-} from "@moontalk/passwords"
+} from "@cutticat/passwords"
 
 // Генерация пароля
 const password = generateRandomPassword(16)

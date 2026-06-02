@@ -1,4 +1,4 @@
-import type { FullyUndefinable } from "@moontalk/types"
+import type { FullyUndefinable } from "@cutticat/types"
 import type { PasswordEncoder } from "./PasswordEncoder.js"
 
 /** Опции делегирующего кодировщика паролей. */

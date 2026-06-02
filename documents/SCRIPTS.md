@@ -1,6 +1,6 @@
-# Скрипты @moontalk/passwords
+# Скрипты @cutticat/passwords
 
-> Документация по скриптам [`package.json`](../package.json) библиотеки кодирования и генерации паролей MoonTalk
+> Документация по скриптам [`package.json`](../package.json) библиотеки кодирования и генерации паролей CuttiCat
 
 ## Содержание
 
