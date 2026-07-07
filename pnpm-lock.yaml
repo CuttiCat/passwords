@@ -9,11 +9,11 @@ importers:
   .:
     dependencies:
       '@cutticat/text':
-        specifier: ^1.0.0
-        version: 1.0.0
+        specifier: ^1.0.2
+        version: 1.0.3
       '@cutticat/types':
-        specifier: ^1.7.0
-        version: 1.7.0
+        specifier: ^1.7.2
+        version: 1.7.2
       bcryptjs:
         specifier: ^3.0.3
         version: 3.0.3
@@ -113,12 +113,12 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@cutticat/text@1.0.0':
-    resolution: {integrity: sha512-hUbh1l9zf6qwMecnfp3ZWoaJ9InTn4GFAnRwiqztHLl9tLxoFHhTslCIa9YXnhzRRErN+/gAGa1AwtNcVqYtrw==, tarball: https://registry.gitflic.ru/company/cutticat/package/-/npm/@cutticat/text/1.0.0/text-1.0.0.tgz}
+  '@cutticat/text@1.0.3':
+    resolution: {integrity: sha512-4sdySQb7AC2KxMPU886vUjKsOjgu0OeoqiAPmVkOHimAJASTbsAy39Ot3whatwmsuSnv53TJHbTFIIV8QCsGng==}
     engines: {node: '>=22.0.0'}
 
-  '@cutticat/types@1.7.0':
-    resolution: {integrity: sha512-rVfxzb6hpUX3UExWPY2PDJCJfs7UKFHroEYgTmWrvmJlTGuM4yK+ygXnFx1HUdkDwxg3u86lMTBopkPKZ7HNAg==, tarball: https://registry.gitflic.ru/company/cutticat/package/-/npm/@cutticat/types/1.7.0/types-1.7.0.tgz}
+  '@cutticat/types@1.7.2':
+    resolution: {integrity: sha512-bKAwKWgb5ZFv914zZqtRjhKfp2cFQeW+GQgdpr0O6el2NxX6cdtIrzueJwPrj2kSDKLrBWz3TocDXLKPLC6ezw==}
     engines: {node: '>=22.0.0'}
 
   '@emnapi/core@1.10.0':
@@ -775,12 +775,12 @@ snapshots:
   '@biomejs/cli-win32-x64@2.4.16':
     optional: true
 
-  '@cutticat/text@1.0.0':
+  '@cutticat/text@1.0.3':
     dependencies:
-      '@cutticat/types': 1.7.0
+      '@cutticat/types': 1.7.2
       safe-stable-stringify: 2.5.0
 
-  '@cutticat/types@1.7.0': {}
+  '@cutticat/types@1.7.2': {}
 
   '@emnapi/core@1.10.0':
     dependencies:

@@ -3,7 +3,7 @@
   "publishConfig": {
     "access": "public"
   },
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "CuttiCat library for password encoding and generation",
   "author": "Maksim Victorovich Fomin",
   "repository": {
