@@ -3,7 +3,7 @@
   "publishConfig": {
     "access": "public"
   },
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "CuttiCat library for password encoding and generation",
   "author": "Maksim Victorovich Fomin",
   "repository": {
@@ -38,8 +38,8 @@
     "test:coverage": "tsx --test --experimental-test-coverage \"./tests/**/*.test.ts\""
   },
   "dependencies": {
-    "@cutticat/text": "^1.0.0",
-    "@cutticat/types": "^1.7.0",
+    "@cutticat/text": "^1.0.2",
+    "@cutticat/types": "^1.7.2",
     "bcryptjs": "^3.0.3"
   },
   "devDependencies": {
