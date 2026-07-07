@@ -1,35 +1,35 @@
 import type { FullyUndefinable } from "@cutticat/types"
 import type { PasswordEncoder } from "./PasswordEncoder.js"
 
-/** Опции делегирующего кодировщика паролей. */
+/** Delegating password encoder options. */
 export type DelegatingPasswordEncoderOptions = FullyUndefinable<{
-  /** Карта или массив пар [имя, кодировщик]. */
+  /** Map or array of [name, encoder] pairs. */
   encoders: Map<string, PasswordEncoder> | [string, PasswordEncoder][]
-  /** Имя кодировщика по умолчанию. */
+  /** Default encoder name. */
   defaultEncoderName: string
-  /** Резервный кодировщик при отсутствии основного. */
+  /** Fallback encoder when the primary one is unavailable. */
   fallbackEncoder: PasswordEncoder
-  /** Стратегия использования резервного кодировщика. */
+  /** Strategy for using the fallback encoder. */
   fallbackStrategy: DelegatingPasswordEncoderFallbackStrategy
 }>
 
 /**
- * Стратегия использования резервного кодировщика, когда основной недоступен.
+ * Strategy for using the fallback encoder when the primary one is unavailable.
  *
- * - **always** — всегда использовать резервный кодировщик
- * - **unnamed** — использовать резервный, если имя кодировщика не указано в закодированном пароле
- * - **never** — выбрасывать ошибку, если имя кодировщика не указано или не найдено
+ * - **always** — always use the fallback encoder
+ * - **unnamed** — use the fallback when no encoder name is specified in the encoded password
+ * - **never** — throw an error when the encoder name is missing or not found
  */
 export type DelegatingPasswordEncoderFallbackStrategy = "always" | "unnamed" | "never"
 
 /**
- * Кодировщик паролей, который делегирует работу другому кодировщику в зависимости от имени кодировщика.
- * Поддерживает несколько алгоритмов кодирования и стратегию fallback.
+ * Password encoder that delegates to another encoder based on the encoder name.
+ * Supports multiple encoding algorithms and a fallback strategy.
  */
 export class DelegatingPasswordEncoder implements PasswordEncoder {
   // Constants
 
-  /** Стратегия по умолчанию: всегда использовать резервный кодировщик. */
+  /** Default strategy: always use the fallback encoder. */
   static readonly defaultFallbackStrategy: DelegatingPasswordEncoderFallbackStrategy = "always"
 
   // Fields
@@ -42,7 +42,7 @@ export class DelegatingPasswordEncoder implements PasswordEncoder {
   // Constructor
 
   /**
-   * @param options - Опции делегирующего кодировщика (опционально).
+   * @param options - Delegating encoder options (optional).
    */
   constructor(options: Readonly<DelegatingPasswordEncoderOptions> = {}) {
     const encoders = options.encoders ?? []

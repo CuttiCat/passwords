@@ -1,19 +1,19 @@
 /**
- * Тип для кодирования и проверки паролей.
+ * Type for encoding and verifying passwords.
  */
 export type PasswordEncoder = {
   /**
-   * Кодирует пароль.
-   * @param password - Пароль для кодирования.
-   * @returns Закодированный пароль.
+   * Encodes a password.
+   * @param password - Password to encode.
+   * @returns Encoded password.
    */
   encode(password: string): Promise<string>
 
   /**
-   * Проверяет, соответствует ли пароль закодированному паролю.
-   * @param password - Пароль для проверки.
-   * @param encodedPassword - Закодированный пароль для сравнения.
-   * @returns true, если пароль соответствует закодированному паролю, false в противном случае.
+   * Checks whether a password matches the encoded password.
+   * @param password - Password to verify.
+   * @param encodedPassword - Encoded password to compare against.
+   * @returns true if the password matches the encoded password, false otherwise.
    */
   matches(password: string, encodedPassword: string): Promise<boolean>
 }

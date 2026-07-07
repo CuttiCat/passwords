@@ -3,24 +3,24 @@ import { BcryptPasswordEncoder } from "./BcryptPasswordEncoder.js"
 import { DelegatingPasswordEncoder } from "./DelegatingPasswordEncoder.js"
 import { PlainTextPasswordEncoder } from "./PlainTextPasswordEncoder.js"
 
-/** Опции кодировщика паролей по умолчанию. */
+/** Default password encoder options. */
 export type DefaultPasswordEncoderOptions = FullyUndefinable<{
-  /** Режим разработки: true — plain text, false — bcrypt. */
+  /** Development mode: true — plain text, false — bcrypt. */
   isDevelopment: boolean
-  /** Настройки bcrypt (опционально). */
+  /** Bcrypt settings (optional). */
   bcrypt: FullyUndefinable<{
-    /** Число раундов соли для bcrypt. */
+    /** Number of salt rounds for bcrypt. */
     saltRounds: number
   }>
 }>
 
 /**
- * Кодировщик паролей по умолчанию.
- * В режиме development использует plain text кодировщик, в production — bcrypt.
+ * Default password encoder.
+ * Uses the plain text encoder in development mode and bcrypt in production.
  */
 export class DefaultPasswordEncoder extends DelegatingPasswordEncoder {
   /**
-   * @param options - Опции кодировщика (isDevelopment, bcrypt).
+   * @param options - Encoder options (isDevelopment, bcrypt).
    */
   constructor({
     isDevelopment,

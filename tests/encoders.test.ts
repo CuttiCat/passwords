@@ -79,7 +79,7 @@ test("DelegatingPasswordEncoder uses fallback encoder when encoder not found", a
     fallbackStrategy: "always",
   })
   const password = "test-password"
-  // Используем несуществующий энкодер в закодированном пароле
+  // Use a non-existent encoder in the encoded password
   const encoded = "unknown:test-password"
   assert.strictEqual(await encoder.matches(password, encoded), true)
 })

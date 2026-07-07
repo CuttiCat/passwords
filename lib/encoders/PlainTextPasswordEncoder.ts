@@ -1,8 +1,8 @@
 import type { PasswordEncoder } from "./PasswordEncoder.js"
 
 /**
- * Кодировщик паролей, который хранит пароли в открытом виде (без кодирования).
- * Используется только для разработки.
+ * Password encoder that stores passwords in plain text (without encoding).
+ * For development use only.
  */
 export class PlainTextPasswordEncoder implements PasswordEncoder {
   // Methods

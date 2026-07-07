@@ -5,10 +5,10 @@ import {
   uppercaseAsciiAlphabet,
 } from "@cutticat/text"
 
-/** Длина пароля по умолчанию (16 символов). */
+/** Default password length (16 characters). */
 export const defaultPasswordLength = 16
 
-/** Символы для генерации пароля по умолчанию (буквы, цифры, спецсимволы). */
+/** Default characters for password generation (letters, digits, special characters). */
 export const defaultPasswordChars = [
   ...lowercaseAsciiAlphabet,
   ...uppercaseAsciiAlphabet,
@@ -17,12 +17,12 @@ export const defaultPasswordChars = [
 ].join("")
 
 /**
- * Генерирует криптографически случайный пароль длиной length символов.
- * Использует Web Crypto API (getRandomValues), работает в Node.js и браузере.
+ * Generates a cryptographically random password of the given length.
+ * Uses the Web Crypto API (getRandomValues); works in Node.js and the browser.
  *
- * @param length - Длина пароля (по умолчанию defaultPasswordLength)
- * @param chars - Символы для генерации пароля (по умолчанию defaultPasswordChars)
- * @returns Случайный пароль
+ * @param length - Password length (default defaultPasswordLength)
+ * @param chars - Characters for password generation (default defaultPasswordChars)
+ * @returns A random password
  */
 export function generateRandomPassword(
   length: number = defaultPasswordLength,

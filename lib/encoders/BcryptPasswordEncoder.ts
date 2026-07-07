@@ -2,18 +2,18 @@ import bcrypt from "bcryptjs"
 import type { PasswordEncoder } from "./PasswordEncoder.js"
 
 /**
- * Кодировщик паролей, использующий bcrypt для кодирования и проверки паролей.
+ * Password encoder that uses bcrypt to encode and verify passwords.
  */
 export class BcryptPasswordEncoder implements PasswordEncoder {
   // Constants
 
-  /** Число раундов соли по умолчанию (10). */
+  /** Default number of salt rounds (10). */
   static readonly defaultSaltRounds = 10
 
   // Constructor
 
   /**
-   * @param saltRounds - Число раундов bcrypt (по умолчанию 10). Большее значение — надёжнее, но медленнее.
+   * @param saltRounds - Number of bcrypt rounds (default 10). Higher values are more secure but slower.
    */
   constructor(readonly saltRounds: number = BcryptPasswordEncoder.defaultSaltRounds) {}
 

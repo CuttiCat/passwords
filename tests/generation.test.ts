@@ -30,10 +30,10 @@ test("generateRandomPassword uses default characters", () => {
 
 test("defaultPasswordChars contains expected character sets", () => {
   assert.ok(defaultPasswordChars.length > 0)
-  // Проверяем, что есть хотя бы одна буква нижнего регистра
+  // Verify at least one lowercase letter is present
   assert.ok(/[a-z]/.test(defaultPasswordChars))
-  // Проверяем, что есть хотя бы одна буква верхнего регистра
+  // Verify at least one uppercase letter is present
   assert.ok(/[A-Z]/.test(defaultPasswordChars))
-  // Проверяем, что есть хотя бы одна цифра
+  // Verify at least one digit is present
   assert.ok(/[0-9]/.test(defaultPasswordChars))
 })

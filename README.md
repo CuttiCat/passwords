@@ -1,27 +1,27 @@
 # @cutticat/passwords
 
-Библиотека кодирования и генерации паролей в проекте CuttiCat.
+Password encoding and generation library.
 
-## Содержание
+## Contents
 
-- [Обзор](#обзор)
-- [Установка](#установка)
-- [Быстрый старт](#быстрый-старт)
+- [Overview](#overview)
+- [Installation](#installation)
+- [Quick start](#quick-start)
 - [API](#api)
-- [Документация](#документация)
-- [Требования](#требования)
+- [Documentation](#documentation)
+- [Requirements](#requirements)
 
-## Обзор
+## Overview
 
-Библиотека предоставляет кодировщики паролей (PlainText, Bcrypt, DelegatingPasswordEncoder, DefaultPasswordEncoder) и функцию генерации случайных паролей. Использует типы из `@cutticat/types` и алфавиты из `@cutticat/text`.
+The library provides password encoders (PlainText, Bcrypt, DelegatingPasswordEncoder, DefaultPasswordEncoder) and a random password generation function. It uses types from `@cutticat/types` and alphabets from `@cutticat/text`.
 
-## Установка
+## Installation
 
 ```bash
 pnpm i @cutticat/passwords
 ```
 
-## Быстрый старт
+## Quick start
 
 ```typescript
 import {
@@ -31,15 +31,15 @@ import {
   PlainTextPasswordEncoder,
 } from "@cutticat/passwords"
 
-// Генерация пароля
+// Password generation
 const password = generateRandomPassword(16)
 
-// Bcrypt-кодирование
+// Bcrypt encoding
 const encoder = new BcryptPasswordEncoder()
 const encoded = await encoder.encode(password)
 const matches = await encoder.matches(password, encoded) // true
 
-// Default encoder (plain в dev, bcrypt в prod)
+// Default encoder (plain in dev, bcrypt in prod)
 const defaultEncoder = new DefaultPasswordEncoder({ isDevelopment: false })
 const hash = await defaultEncoder.encode(password)
 ```
@@ -48,31 +48,32 @@ const hash = await defaultEncoder.encode(password)
 
 ### Generation
 
-- `generateRandomPassword(length?, chars?)` — генерирует случайный пароль
-- `defaultPasswordLength` — длина по умолчанию (16)
-- `defaultPasswordChars` — символы по умолчанию (буквы, цифры, спецсимволы)
+- `generateRandomPassword(length?, chars?)` — generates a random password
+- `defaultPasswordLength` — default length (16)
+- `defaultPasswordChars` — default characters (letters, digits, special characters)
 
 ### Encoders
 
-- `PasswordEncoder` — интерфейс кодировщика (encode, matches)
-- `PlainTextPasswordEncoder` — пароли в открытом виде (только для dev)
-- `BcryptPasswordEncoder` — bcrypt-кодирование
-- `DelegatingPasswordEncoder` — делегирует выбранному кодировщику
-- `DefaultPasswordEncoder` — plain в dev, bcrypt в prod
-- `DefaultPasswordEncoderOptions` — опции: isDevelopment, bcrypt.saltRounds
+- `PasswordEncoder` — encoder interface (encode, matches)
+- `PlainTextPasswordEncoder` — plain-text passwords (dev only)
+- `BcryptPasswordEncoder` — bcrypt encoding
+- `DelegatingPasswordEncoder` — delegates to a selected encoder
+- `DefaultPasswordEncoder` — plain in dev, bcrypt in prod
+- `DefaultPasswordEncoderOptions` — options: isDevelopment, bcrypt.saltRounds
 - `DelegatingPasswordEncoderOptions` — encoders, defaultEncoderName, fallbackEncoder, fallbackStrategy
 
-## Документация
+## Documentation
 
-Подробная документация:
+See also:
 
-- [Структура проекта](documents/STRUCTURE.md)
-- [Скрипты](documents/SCRIPTS.md)
-- [Руководство по стилю](documents/STYLE_GUIDE.md)
+- [Project structure](documents/STRUCTURE.md)
+- [Scripts](documents/SCRIPTS.md)
+- [Style guide](documents/STYLE_GUIDE.md)
+- [Contributing](documents/CONTRIBUTING.md)
 
-Полная документация API доступна в JSDoc-комментариях. Используйте автодополнение IDE для просмотра.
+Full API documentation is available in JSDoc comments. Use your IDE autocomplete to browse it.
 
-## Требования
+## Requirements
 
 - Node.js >= 22.0.0
 - pnpm >= 10.17.0
