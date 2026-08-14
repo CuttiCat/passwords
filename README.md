@@ -13,7 +13,9 @@ Password encoding and generation library.
 
 ## Overview
 
-The library provides password encoders (PlainText, Bcrypt, DelegatingPasswordEncoder, DefaultPasswordEncoder) and a random password generation function. It uses types from `@cutticat/types` and alphabets from `@cutticat/text`.
+The library provides password encoders (PlainText, Bcrypt, DelegatingPasswordEncoder,
+DefaultPasswordEncoder) and a random password generation function. It uses types from
+`@cutticat/types` and alphabets from `@cutticat/text`.
 
 ## Installation
 
@@ -60,7 +62,8 @@ const hash = await defaultEncoder.encode(password)
 - `DelegatingPasswordEncoder` — delegates to a selected encoder
 - `DefaultPasswordEncoder` — plain in dev, bcrypt in prod
 - `DefaultPasswordEncoderOptions` — options: isDevelopment, bcrypt.saltRounds
-- `DelegatingPasswordEncoderOptions` — encoders, defaultEncoderName, fallbackEncoder, fallbackStrategy
+- `DelegatingPasswordEncoderOptions` — encoders, defaultEncoderName, fallbackEncoder,
+  fallbackStrategy
 
 ## Documentation
 
