@@ -1,3 +1,3 @@
-export * from "./encoders/index.js"
+export * from "./encoders/index.ts"
 
-export * from "./generation.js"
+export * from "./generation.ts"

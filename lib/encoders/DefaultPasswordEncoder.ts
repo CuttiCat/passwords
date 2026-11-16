@@ -1,7 +1,7 @@
 import type { DeepReadonly, FullyUndefinable } from "@cutticat/types"
-import { BcryptPasswordEncoder } from "./BcryptPasswordEncoder.js"
-import { DelegatingPasswordEncoder } from "./DelegatingPasswordEncoder.js"
-import { PlainTextPasswordEncoder } from "./PlainTextPasswordEncoder.js"
+import { BcryptPasswordEncoder } from "./BcryptPasswordEncoder.ts"
+import { DelegatingPasswordEncoder } from "./DelegatingPasswordEncoder.ts"
+import { PlainTextPasswordEncoder } from "./PlainTextPasswordEncoder.ts"
 
 /** Default password encoder options. */
 export type DefaultPasswordEncoderOptions = FullyUndefinable<{

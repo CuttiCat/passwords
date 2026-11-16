@@ -1,9 +1,9 @@
 import { test } from "node:test"
 import assert from "node:assert"
-import { BcryptPasswordEncoder } from "@/encoders/BcryptPasswordEncoder.js"
-import { DefaultPasswordEncoder } from "@/encoders/DefaultPasswordEncoder.js"
-import { DelegatingPasswordEncoder } from "@/encoders/DelegatingPasswordEncoder.js"
-import { PlainTextPasswordEncoder } from "@/encoders/PlainTextPasswordEncoder.js"
+import { BcryptPasswordEncoder } from "#/encoders/BcryptPasswordEncoder.ts"
+import { DefaultPasswordEncoder } from "#/encoders/DefaultPasswordEncoder.ts"
+import { DelegatingPasswordEncoder } from "#/encoders/DelegatingPasswordEncoder.ts"
+import { PlainTextPasswordEncoder } from "#/encoders/PlainTextPasswordEncoder.ts"
 
 test("PlainTextPasswordEncoder encodes password as-is", async () => {
   const encoder = new PlainTextPasswordEncoder()

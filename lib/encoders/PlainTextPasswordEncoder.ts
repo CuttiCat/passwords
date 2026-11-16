@@ -1,4 +1,4 @@
-import type { PasswordEncoder } from "./PasswordEncoder.js"
+import type { PasswordEncoder } from "./PasswordEncoder.ts"
 
 /**
  * Password encoder that stores passwords in plain text (without encoding).

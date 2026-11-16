@@ -1,5 +1,5 @@
 import type { FullyUndefinable } from "@cutticat/types"
-import type { PasswordEncoder } from "./PasswordEncoder.js"
+import type { PasswordEncoder } from "./PasswordEncoder.ts"
 
 /** Delegating password encoder options. */
 export type DelegatingPasswordEncoderOptions = FullyUndefinable<{

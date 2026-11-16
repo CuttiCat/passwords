@@ -9,7 +9,7 @@ import {
 export const defaultPasswordLength = 16
 
 /** Default characters for password generation (letters, digits, special characters). */
-export const defaultPasswordChars = [
+export const defaultPasswordChars: string = [
   ...lowercaseAsciiAlphabet,
   ...uppercaseAsciiAlphabet,
   ...numericAsciiAlphabet,

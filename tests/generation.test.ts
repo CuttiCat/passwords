@@ -4,7 +4,7 @@ import {
   defaultPasswordChars,
   defaultPasswordLength,
   generateRandomPassword,
-} from "@/generation.js"
+} from "#/generation.ts"
 
 test("generateRandomPassword generates password of correct length", () => {
   const password = generateRandomPassword(10)
