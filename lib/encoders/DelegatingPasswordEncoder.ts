@@ -62,7 +62,7 @@ export class DelegatingPasswordEncoder implements PasswordEncoder {
   // - Public
 
   async encode(password: string): Promise<string> {
-    const { encoder, encoderName } = this._getEncoder()
+    const { encoder, encoderName } = this.#getEncoder()
     const encodedPassword = await encoder.encode(password)
 
     return encoderName != null ? `${encoderName}:${encodedPassword}` : encodedPassword
@@ -70,15 +70,15 @@ export class DelegatingPasswordEncoder implements PasswordEncoder {
 
   async matches(password: string, encodedPassword: string): Promise<boolean> {
     const { encoderName, encodedPasswordValue } =
-      this._splitEncoderNameAndEncodedPassword(encodedPassword)
-    const { encoder } = this._getEncoder(encoderName)
+      this.#splitEncoderNameAndEncodedPassword(encodedPassword)
+    const { encoder } = this.#getEncoder(encoderName)
 
     return await encoder.matches(password, encodedPasswordValue)
   }
 
   // - Private
 
-  private _getEncoder(encoderName: string | undefined = this.defaultEncoderName): {
+  #getEncoder(encoderName: string | undefined = this.defaultEncoderName): {
     encoder: PasswordEncoder
     encoderName: string | undefined
   } {
@@ -101,7 +101,7 @@ export class DelegatingPasswordEncoder implements PasswordEncoder {
     return { encoder, encoderName }
   }
 
-  private _splitEncoderNameAndEncodedPassword(encodedPassword: string): {
+  #splitEncoderNameAndEncodedPassword(encodedPassword: string): {
     encoderName: string | undefined
     encodedPasswordValue: string
   } {
