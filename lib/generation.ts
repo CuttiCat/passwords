@@ -1,19 +1,14 @@
-import {
-  lowercaseAsciiAlphabet,
-  numericAsciiAlphabet,
-  specialCharactersAsciiAlphabet,
-  uppercaseAsciiAlphabet,
-} from "@cutticat/text"
+import { asciiDigits, asciiLowercase, asciiSpecialCharacters, asciiUppercase } from "@cutticat/text"
 
 /** Default password length (16 characters). */
 export const defaultPasswordLength = 16
 
 /** Default characters for password generation (letters, digits, special characters). */
 export const defaultPasswordChars: string = [
-  ...lowercaseAsciiAlphabet,
-  ...uppercaseAsciiAlphabet,
-  ...numericAsciiAlphabet,
-  ...specialCharactersAsciiAlphabet,
+  ...asciiLowercase,
+  ...asciiUppercase,
+  ...asciiDigits,
+  ...asciiSpecialCharacters,
 ].join("")
 
 /**
