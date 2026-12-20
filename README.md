@@ -1,6 +1,6 @@
 # @cutticat/passwords
 
-Password encoding and generation library.
+Hash passwords with bcrypt, plug in other encoders and generate random passwords.
 
 ## Contents
 
