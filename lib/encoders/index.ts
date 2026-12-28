@@ -1,5 +1,5 @@
 export * from "./BcryptPasswordEncoder.ts"
 export * from "./DefaultPasswordEncoder.ts"
 export * from "./DelegatingPasswordEncoder.ts"
-export * from "./PlainTextPasswordEncoder.ts"
 export * from "./PasswordEncoder.ts"
+export * from "./PlainTextPasswordEncoder.ts"

@@ -1,5 +1,5 @@
+import assert from "node:assert/strict"
 import { test } from "node:test"
-import assert from "node:assert"
 import { BcryptPasswordEncoder } from "#/encoders/BcryptPasswordEncoder.ts"
 import { DefaultPasswordEncoder } from "#/encoders/DefaultPasswordEncoder.ts"
 import { DelegatingPasswordEncoder } from "#/encoders/DelegatingPasswordEncoder.ts"
